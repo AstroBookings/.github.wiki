@@ -1,4 +1,4 @@
-Welcome to the Astro Bookings project wiki!
+Welcome to the **Astro Bookings** project wiki!
 
 Here you will find documentation related to the entire development lifecycle.
 
@@ -33,7 +33,6 @@ Here you will find documentation related to the entire development lifecycle.
 ### Databases
 
 ### Frontend Frameworks
-
 
 # Deployment
 
