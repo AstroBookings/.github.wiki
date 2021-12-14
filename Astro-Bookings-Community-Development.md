@@ -1,4 +1,4 @@
-Welcome to the **Astro Bookings** project wiki!
+Welcome to the [**Astro Bookings**](https://github.com/AstroBookings) project **wiki**!
 
 Here you will find documentation related to the entire development lifecycle.
 
