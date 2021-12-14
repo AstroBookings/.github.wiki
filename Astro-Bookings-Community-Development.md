@@ -1,6 +1,7 @@
-Welcome to the [**Astro Bookings**](https://github.com/AstroBookings) project **wiki**!
+# 📚 Development process documentation
 
-Documentation related to the entire development lifecycle.
+Welcome to the [**Astro Bookings**](https://github.com/AstroBookings) project
+_wiki_ with documentation related to the entire development lifecycle.
 
 # [Requirements](https://github.com/AstroBookings/.github/wiki/Requirements)
 
