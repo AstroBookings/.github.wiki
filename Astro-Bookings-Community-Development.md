@@ -1,43 +1,19 @@
 Welcome to the [**Astro Bookings**](https://github.com/AstroBookings) project **wiki**!
 
-Here you will find documentation related to the entire development lifecycle.
+Documentation related to the entire development lifecycle.
 
-# Requirements
+# [Requirements](https://github.com/AstroBookings/.github/wiki/Requirements)
 
 - What our client wants
 
-# Design
+# [Design](https://github.com/AstroBookings/.github/wiki/Design)
 
-## Strategic DDD
+- What we want to build
 
-## Context Diagram
+# [Code](https://github.com/AstroBookings/.github/wiki/Code)
 
-## Tactical DDD
+- What we really build
 
-## Container Diagram
+# [Deployment](https://github.com/AstroBookings/.github/wiki/Deployment)
 
-# Code
-
-## Guidelines
-
-### Testing
-
-### Clean Code
-
-## Technology elections
-
-### Languages
-
-### Backend Frameworks
-
-### Databases
-
-### Frontend Frameworks
-
-# Deployment
-
-## Hosting
-
-## Pipelines
-
-## Testing e2e
+- What we ship
