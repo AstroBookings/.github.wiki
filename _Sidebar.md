@@ -1,4 +1,4 @@
-- [Home](https://github.com/AstroBookings/.github/wiki/Astro-Bookings-Community-Development)
+- [Home](https://github.com/AstroBookings/.github/wiki/)
 - [Requirements](https://github.com/AstroBookings/.github/wiki/Requirements)
 - [Design](https://github.com/AstroBookings/.github/wiki/Design)
 - [Code](https://github.com/AstroBookings/.github/wiki/Code)
