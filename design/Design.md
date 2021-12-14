@@ -2,8 +2,16 @@
 
 ## Strategic DDD
 
-## Context Diagram
+### Ubiquitous language
+
+### Bounded context
+
+### Context Diagram
 
 ## Tactical DDD
 
-## Container Diagram
+### Aggregates, Entities and Value Objects
+
+### Modules, Services, Events and Repositories
+
+### Container Diagram
