@@ -1,11 +1,15 @@
-# Requirements
+# What our client wants
 
-These are the letters received from Astro Bookings department managers.
+## Letters from our clients
 
-## [Astro Bookings CEO letter ](https://github.com/AstroBookings/.github/wiki/AstroBookings-CEO-letter)
+These are the first letters received from Astro Bookings department managers.
 
-## [Operational requirements from the Astro Bookings COO ](https://github.com/AstroBookings/.github/wiki/AstroBookings-COO-letter)
+They are so general but has enough information for from a good starting point.
 
-## [Marketing requirements from the Astro Bookings CMO ](https://github.com/AstroBookings/.github/wiki/AstroBookings-CMO-letter)
+### [Astro Bookings CEO letter ](https://github.com/AstroBookings/.github/wiki/AstroBookings-CEO-letter)
 
-## [Technical requirements from the Astro Bookings CTO ](https://github.com/AstroBookings/.github/wiki/AstroBookings-CMO-letter)
+### [Operational requirements from the Astro Bookings COO ](https://github.com/AstroBookings/.github/wiki/AstroBookings-COO-letter)
+
+### [Marketing requirements from the Astro Bookings CMO ](https://github.com/AstroBookings/.github/wiki/AstroBookings-CMO-letter)
+
+### [Technical requirements from the Astro Bookings CTO ](https://github.com/AstroBookings/.github/wiki/AstroBookings-CMO-letter)

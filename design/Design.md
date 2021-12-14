@@ -1,4 +1,4 @@
-# Design
+# What we want to build
 
 ## Strategic DDD
 
