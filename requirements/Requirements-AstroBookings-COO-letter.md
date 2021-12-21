@@ -12,6 +12,10 @@ Our affiliated **suppliers** want to be notified in real-time of every booking o
 
 Our **staff** in charge needs to be able to add, change or remove any information about suppliers, their rockets, and hotels.
 
+How we make money? We charge a small 10% fee of each transaction to our suppliers for their first 10 offers. After that we only charge 5%.
+
+Prices for clients are established and charged directly by the operators.
+
 My colleagues from the marketing and technology departments will give you more requirements to be fulfilled by your solution.
 
 Don’t hesitate to ask anything you want, best regards
