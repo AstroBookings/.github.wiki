@@ -1,6 +1,6 @@
 # Domain
 
-> Travelers book tickets for trips offered
+> Travellers book tickets for trips offered
 
 ## Concepts
 
@@ -11,7 +11,7 @@
 - Provider
 - Loyal Provider
 - Flight only
-- Flight with hotel stay
+- Flight with a hotel stay
 
 ## Events
 
@@ -26,22 +26,28 @@
 
 ## Processes
 
-- Publish offer on web
+- Publish offer on the web
 - Notify offer to VIP by email
-- Notify every booking to provider
-- Notify every cancellation to provider
-- Notify trip cancellation to traveller
+- Notify every booking to the provider
+- Notify every cancellation to the provider
+- Notify trip cancellation to the traveller by email
 - Send trip invoice to provider
-- Mark a Traveller as VIP
-- Mark a Provider as Loyal
+- Mark a traveller as VIP
+- Mark a provider as Loyal
 - Approve a provider
 - Reject a provider
 
 ## Rules
 
-- First 10 trips are charged 10% of traveller cost to the provider
-- Next trips are charged 5% of traveller cost to the loyal provider
-- Travellers ticket cancellation are charged based on time to launch
+- The first 10 trips are charged 10% of what travellers paid to the provider
+- Next trips are charged 5% of what travellers paid to the provider
+- Travellers ticket cancellations are charged based on time to launch
 - Any traveller can book up to 4 tickets per trip
 - VIP travellers can book up to 6 tickets per trip
 - Any traveller with more than 2 tickets is considered a VIP
+
+## Diagrams
+
+- [Context DSL](https://github.com/AstroBookings/.github/wiki/requirements/context.diagram.dsl)
+
+- [Context image](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-SystemContext.png)
