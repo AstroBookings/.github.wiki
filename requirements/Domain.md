@@ -1,6 +1,9 @@
-# Domain
+# Astro Bookings domain model
 
-> Travellers book tickets for trips offered
+> Travellers book tickets for offered trips
+
+Staring with the letters with requirements received from Astro Bookings department managers, we performed an online event storm with all of them.
+After that meeting we could distilled this problem space.
 
 ## Concepts
 
@@ -48,6 +51,10 @@
 
 ## Diagrams
 
-- [Context DSL](https://github.com/AstroBookings/.github/wiki/requirements/context.diagram.dsl)
+### Context
 
-- [Context image](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-SystemContext.png)
+[More info on Level 1 of C4 diagram model](https://c4model.com/#SystemContextDiagram)
+
+#### [Context DSL](https://github.com/AstroBookings/.github/wiki/requirements/context.diagram.dsl)
+
+![Context image](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-SystemContext.png)
