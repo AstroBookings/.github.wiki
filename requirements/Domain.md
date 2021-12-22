@@ -2,19 +2,9 @@
 
 > Travellers book tickets for offered trips
 
-Staring with the letters with requirements received from Astro Bookings department managers, we performed an online event storm with all of them.
-After that meeting we could distilled this problem space.
+Starting with the [letters with requirements](https://github.com/AstroBookings/.github/wiki/Requirements) received from Astro Bookings department managers, we performed an online event storm with all of them.
 
-## Concepts
-
-- Trip
-- Ticket
-- Traveller
-- VIP Traveller
-- Provider
-- Loyal Provider
-- Flight only
-- Flight with a hotel stay
+After that meeting we could distilled this **problem space**.
 
 ## Events
 
@@ -26,6 +16,17 @@ After that meeting we could distilled this problem space.
 - Traveller registered
 - Trip charged
 - Traveller upgraded to VIP
+
+## Concepts
+
+- Trip
+- Ticket
+- Traveller
+- VIP Traveller
+- Provider
+- Loyal Provider
+- Flight only
+- Flight with a hotel stay
 
 ## Processes
 
@@ -53,8 +54,15 @@ After that meeting we could distilled this problem space.
 
 ### Context
 
-[More info on Level 1 of C4 diagram model](https://c4model.com/#SystemContextDiagram)
+> [_More info on Level 1 of C4 diagram model_](https://c4model.com/#SystemContextDiagram)
 
-#### [Context DSL](https://github.com/AstroBookings/.github/wiki/requirements/context.diagram.dsl)
+#### [Context diagram textual definition with DSL](https://github.com/AstroBookings/.github/wiki/requirements/context.diagram.dsl)
 
 ![Context image](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-SystemContext.png)
+
+### Events flow
+
+Domain events ordered in a time line.
+Connected with actors.
+
+> 🚧 To be done...
