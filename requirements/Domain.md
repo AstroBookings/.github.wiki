@@ -1,10 +1,10 @@
 # Astro Bookings domain model
 
-> Travellers book tickets for offered trips
+> Travelers book tickets for the trips offered
 
 Starting with the [letters with requirements](https://github.com/AstroBookings/.github/wiki/Requirements) received from Astro Bookings department managers, we performed an online event storm with all of them.
 
-After that meeting we could distilled this **problem space**.
+After that meeting, we could distil the **problem space** as lists of knowledge items.
 
 ## Events
 
@@ -13,16 +13,16 @@ After that meeting we could distilled this **problem space**.
 - Trip offered
 - Trip cancelled
 - Affiliated approved
-- Traveller registered
+- Traveler registered
 - Trip charged
-- Traveller upgraded to VIP
+- Traveler upgraded to VIP
 
 ## Concepts
 
 - Trip
 - Ticket
-- Traveller
-- VIP Traveller
+- Traveler
+- VIP Traveler
 - Provider
 - Loyal Provider
 - Flight only
@@ -34,35 +34,35 @@ After that meeting we could distilled this **problem space**.
 - Notify offer to VIP by email
 - Notify every booking to the provider
 - Notify every cancellation to the provider
-- Notify trip cancellation to the traveller by email
+- Notify trip cancellation to the traveler by email
 - Send trip invoice to provider
-- Mark a traveller as VIP
+- Mark a traveler as VIP
 - Mark a provider as Loyal
 - Approve a provider
 - Reject a provider
 
 ## Rules
 
-- The first 10 trips are charged 10% of what travellers paid to the provider
-- Next trips are charged 5% of what travellers paid to the provider
-- Travellers ticket cancellations are charged based on time to launch
-- Any traveller can book up to 4 tickets per trip
-- VIP travellers can book up to 6 tickets per trip
-- Any traveller with more than 2 tickets is considered a VIP
+- The first 10 trips are charged 10% of what travelers paid to the provider
+- Next trips are charged 5% of what travelers paid to the provider
+- Travelers ticket cancellations are charged based on time to launch
+- Any traveler can book up to 4 tickets per trip
+- VIP travelers can book up to 6 tickets per trip
+- Any traveler with more than 2 tickets is considered a VIP
 
-## Diagrams
+## ✒️ Diagrams
 
-### Context
+### Context diagram
 
 > [_More info on Level 1 of C4 diagram model_](https://c4model.com/#SystemContextDiagram)
 
-#### [Context diagram textual definition with DSL](https://github.com/AstroBookings/.github/wiki/requirements/context.diagram.dsl)
+#### [⌨️ See the context diagram textual definition with DSL](https://github.com/AstroBookings/.github/wiki/requirements/context.diagram.dsl)
 
 ![Context image](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-SystemContext.png)
 
 ### Events flow
 
-Domain events ordered in a time line.
+Domain events will be ordered in a timeline.
 Connected with actors.
 
 > 🚧 To be done...
