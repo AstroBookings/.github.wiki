@@ -52,7 +52,7 @@ After that meeting, we could distil the **problem space** as lists of knowledge 
 
 ## ✒️ Diagrams
 
-### Context diagram
+### 1️⃣ Context diagram
 
 > [_More info on Level 1 of C4 diagram model_](https://c4model.com/#SystemContextDiagram)
 
@@ -60,7 +60,7 @@ After that meeting, we could distil the **problem space** as lists of knowledge 
 
 ![Context image](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-SystemContext.png)
 
-### Events flow
+### ➡️ Events flow
 
 Domain events will be ordered in a timeline.
 Connected with actors.
