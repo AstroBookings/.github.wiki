@@ -5,27 +5,27 @@
 workspace "Astro Bookings" "Domain model for Astro Bookings software system" {
 
     model {
-        traveller = person "Traveller User" "A person who book or cancel trips." "Traveller"
-        // tripsProvider = person "tripsProvider Company" "A company that offers trips." "Provider"
+        traveler = person "Traveler User" "Someone who books a trip." "Traveler"
+        operator = person "Operator User" "A company that offers trips." "Operator"
 
-        providerAPI = softwaresystem "Trips Provider API" "An API to comunicate with a provider of trips" "Existing System"
+        operatorAPI = softwaresystem "Trip Operator API" "An API to comunicate with a operator of trips" "OperatorAPI"
 
-        email = softwaresystem "E-mail System" "An SaaS email provider." "Existing System"
+        email = softwaresystem "E-mail System" "An SaaS email provider." "External System"
 
         enterprise "Astro Bookings Corporation"  {
             abStaff = person "AstroBookings Staff" "An employee of AstroBookings" "ABstaff"
-            astroBookingsSystem = softwaresystem "Astro bookings System" "Allows providers offers trips, and travellers book them."
+            astroBookingsSystem = softwaresystem "Astro Bookings System" "Allows providers offers trips, and travelers book them."
         }
 
         # relationships between people and software systems
-        abStaff -> astroBookingsSystem "Register providers and send invoices"
-        traveller -> astroBookingsSystem "Book or cancel trips"
-        // tripsProvider -> providerAPI "Operates its system"
-        astroBookingsSystem -> providerAPI "Notifies bookings, cancellations, and invoices"
+        operator -> astroBookingsSystem "Register"
+        abStaff -> astroBookingsSystem "Approves operators and send invoices"
+        traveler -> astroBookingsSystem "Confirm or annulate trip booking"
+        astroBookingsSystem -> operatorAPI "Notifies bookings, cancelations, and invoices"
         astroBookingsSystem -> email "Sends e-mail using"
-        providerAPI -> astroBookingsSystem "Offers and notify sucessful or cancelled trips"
-        email -> traveller "Notifications about trip status"
-        // email -> tripsProvider "Invoices"
+        operatorAPI -> astroBookingsSystem "Offers and notifies cancelled trips"
+        email -> traveler "Notifications about trip status"
+        email -> operator "Invoices of trips"
     }
 
     views {
@@ -34,12 +34,12 @@ workspace "Astro Bookings" "Domain model for Astro Bookings software system" {
             include *
             animation {
                 astroBookingsSystem
-                traveller
-                tripsProvider
-                providerAPI
+                traveler
+                operator
+                operatorAPI
                 email
             }
-            autoLayout
+
         }
 
         styles {
@@ -48,20 +48,23 @@ workspace "Astro Bookings" "Domain model for Astro Bookings software system" {
                 fontSize 22
                 shape Person
             }
-            element "Traveller" {
+            element "Traveler" {
                 background #3fb950
             }
-            element "Provider" {
-                background #08427b
+            element "Operator" {
+                background #f85149
+            }
+            element "OperatorAPI" {
+                background #f85149
             }
             element "ABstaff" {
-                background #58a6ff
+                background #a371f7
             }
             element "Software System" {
                 background #a371f7
                 color #ffffff
             }
-            element "Existing System" {
+            element "External System" {
                 background #999999
                 color #ffffff
             }
