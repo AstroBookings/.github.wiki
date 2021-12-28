@@ -4,51 +4,54 @@
 
 Starting with the [letters with requirements](https://github.com/AstroBookings/.github/wiki/Requirements) received from Astro Bookings department managers, we performed an online event storm with all of them.
 
-After that meeting, we could distil the **problem space** as lists of knowledge items.
+After that meeting, we could distill the **problem space** as lists of knowledge items.
 
 ## Events
 
-- Ticket booked
-- Ticket cancelled
-- Trip offered
-- Trip cancelled
-- Affiliated approved
+- Booking confirmed by traveler
+- Booking annulled by traveler
+- Trip offered by the operator
+- Trip canceled by the operator
+- Operator affiliated
 - Traveler registered
-- Trip charged
+- Reservation paid by the traveler
+- Trip charged to the operator
 - Traveler upgraded to VIP
 
 ## Concepts
 
 - Trip
+- Booking
 - Ticket
 - Traveler
+- Passenger
 - VIP Traveler
-- Provider
-- Loyal Provider
+- Operator
+- Loyal operator
 - Flight only
 - Flight with a hotel stay
 
 ## Processes
 
-- Publish offer on the web
-- Notify offer to VIP by email
-- Notify every booking to the provider
-- Notify every cancellation to the provider
+- Publish trip offer on the web
+- Notify offer to VIP traveler by email
+- Notify every booking to the operator
+- Notify every booking annulation to the operator
 - Notify trip cancellation to the traveler by email
 - Send trip invoice to provider
-- Mark a traveler as VIP
-- Mark a provider as Loyal
-- Approve a provider
-- Reject a provider
+- Mark a traveler as a VIP
+- Mark an operator as Loyal
+- Approve an operator 
+- Reject an operator 
 
 ## Rules
 
-- The first 10 trips are charged 10% of what travelers paid to the provider
-- Next trips are charged 5% of what travelers paid to the provider
-- Travelers ticket cancellations are charged based on time to launch
-- Any traveler can book up to 4 tickets per trip
-- VIP travelers can book up to 6 tickets per trip
-- Any traveler with more than 2 tickets is considered a VIP
+- The first 10 trips are charged 1% of what travelers finally paid to the operator
+- Next trips are charged 0.5% of what travelers finally paid to the operator
+- Travelers ticket annulations are charged based on time to launch
+- Any traveler can book tickets up to 4 passengers per trip
+- VIP travelers can book tickets up to 6 passengers per trip
+- Any traveler with more than 2 trips is considered a VIP
 
 ## ✒️ Diagrams
 
