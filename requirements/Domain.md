@@ -8,50 +8,55 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 
 ## Events
 
-- Booking confirmed by traveler
-- Booking annulled by traveler
-- Trip offered by the operator
-- Trip canceled by the operator
-- Operator affiliated
-- Traveler registered
-- Reservation paid by the traveler
-- Trip charged to the operator
-- Traveler upgraded to VIP
+- **Operator** affiliated
+- **Trip** offered by the **Operator**
+- **Traveler** registered
+- **Booking** confirmed by **Traveler**
+- **Booking** annulled by **Traveler**
+- **Trip** canceled by the **Operator**
+- **Booking** paid by the **Traveler**
+- **Trip** charged to the **Operator**
+- **Traveler** upgraded to **VIP Traveler**
+- **Operator** upgraded to **Loyal Operator**
 
 ## Concepts
 
-- Trip
-- Booking
-- Ticket
-- Traveler
-- Passenger
-- VIP Traveler
-- Operator
-- Loyal operator
-- Flight only
-- Flight with a hotel stay
+- **Trip** a journey with flight and optionally staying
+- **Booking** a reservation to trip for one or passengers
+- **Ticket** a passenger pass
+- **Traveler** someone who books a trip
+- **Passenger** someone that travels
+- **VIP Traveler** a traveller that already booked 2 trips
+- **Operator** a company that offers trips
+- **Loyal Operator** an operator thar offered more than 10 trips
+- **Fee** our charged commission
 
 ## Processes
 
-- Publish trip offer on the web
-- Notify offer to VIP traveler by email
-- Notify every booking to the operator
-- Notify every booking annulation to the operator
-- Notify trip cancellation to the traveler by email
-- Send trip invoice to provider
-- Mark a traveler as a VIP
-- Mark an operator as Loyal
-- Approve an operator 
-- Reject an operator 
+- Approve an **Operator**
+- Notify **Trip** offer to every **VIP Traveler** by email
+- Publish **Trip** offer on the web
+- Notify every **Booking** to the **Operator**
+- Notify every **Booking** annulation to the **Operator**
+- Notify **Trip** cancellation to any **Traveler** by email
+- Send **Trip** **Fee** to **Operator**
+- Mark a **Traveler** as a **VIP Traveler**
+- Mark an **Operator** as **Loyal Operator**
+- Reject an **Operator**
 
 ## Rules
 
-- The first 10 trips are charged 1% of what travelers finally paid to the operator
+- The first 10 trips offered by an operator are charged 1% of what travelers finally paid
 - Next trips are charged 0.5% of what travelers finally paid to the operator
-- Travelers ticket annulations are charged based on time to launch
+- Bookings made before public offer have a 10 % discount
+- Travelers can annulate bookings as whole
+- Travelers bookings annulations are charged based on time to launch
 - Any traveler can book tickets up to 4 passengers per trip
 - VIP travelers can book tickets up to 6 passengers per trip
-- Any traveler with more than 2 trips is considered a VIP
+- Any traveler with more than 2 booked trips is considered a VIP
+- Operators can cancel trips and refund full payments to travelers
+- Operators are charged the 50% of usual fees when canceling a trip
+- Loyal Operators are not charged on the trip cancellation
 
 ## ✒️ Diagrams
 
