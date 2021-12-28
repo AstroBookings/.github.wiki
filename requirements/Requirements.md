@@ -4,7 +4,7 @@
 
 These are the first letters received from Astro Bookings department managers.
 
-They are so general but has enough information for from a good starting point.
+They are very general but have enough information to be a good starting point.
 
 - [**General** requirements from the CEO ](https://github.com/AstroBookings/.github/wiki/Requirements-AstroBookings-CEO-letter)
 
