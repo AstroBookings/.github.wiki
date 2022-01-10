@@ -26,9 +26,9 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 - **Ticket** a passenger pass
 - **Traveler** someone who books a trip
 - **Passenger** someone that travels
-- **VIP Traveler** a traveller that already booked 2 trips
+- **VIP Traveler** a traveler that already booked 2 trips
 - **Operator** a company that offers trips
-- **Loyal Operator** an operator thar offered more than 10 trips
+- **Loyal Operator** an operator that offered more than 10 trips
 - **Fee** our charged commission
 
 ## Processes
@@ -55,7 +55,7 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 - VIP travelers can book tickets up to 6 passengers per trip
 - Any traveler with more than 2 booked trips is considered a VIP
 - Operators can cancel trips and refund full payments to travelers
-- Operators are charged the 50% of usual fees when canceling a trip
+- Operators are charged 50% of usual fees when canceling a trip
 - Loyal Operators are not charged on the trip cancellation
 
 ## ✒️ Diagrams
