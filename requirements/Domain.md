@@ -21,21 +21,6 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 
 ---
 
-## 📒 Concepts
-
-- **Agency** AstroBookings, the e-commerce intermediary
-- **Booking** a reservation to trip for one or more passengers
-- **Fee** our charged commission
-- **Loyal Operator** an operator that offered more than 10 trips
-- **Operator** a company that offers trips
-- **Passenger** someone that travels
-- **Ticket** a passenger pass
-- **Traveler** someone who books a trip
-- **Trip** a journey with flight and optionally staying nights
-- **VIP Traveler** a traveler that already booked more than 2 trips
-
----
-
 ## 📋 Processes
 
 - Notify **Trip** offer to every **VIP Traveler** by email
@@ -50,6 +35,21 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 - Send **Trip** management **Fee** to **Operator**
 - Mark a **Traveler** as a **VIP Traveler**
 - Mark an **Operator** as **Loyal Operator**
+
+---
+
+## 📒 Concepts
+
+- **Agency** AstroBookings, the e-commerce intermediary
+- **Booking** a reservation to trip for one or more passengers
+- **Fee** our charged commission
+- **Loyal Operator** an operator that offered more than 10 trips
+- **Operator** a company that offers trips
+- **Passenger** someone that travels
+- **Ticket** a passenger pass
+- **Traveler** someone who books a trip
+- **Trip** a journey with flight and optionally staying nights
+- **VIP Traveler** a traveler that already booked more than 2 trips
 
 ---
 
