@@ -1,16 +1,18 @@
 /*
  * Astro Bookings models
  * - Context
+ * https://structurizr.com/workspace/71367/dsl
 */
 workspace "Astro Bookings" "Domain model for Astro Bookings software system" {
 
     model {
-        traveler = person "Traveler User" "Someone who books a trip." "Traveler"
-        operator = person "Operator User" "A company that offers trips." "Operator"
+        traveler = person "Traveler" "Someone who books a trip." "Traveler"
+        operator = person "Operator" "A company that offers trips." "Operator"
 
-        operatorAPI = softwaresystem "Trip Operator API" "An API to comunicate with a operator of trips" "OperatorAPI"
+        operatorAPI = softwaresystem "Operator API" "An API to comunicate with an Operator" "OperatorAPI"
 
-        email = softwaresystem "E-mail System" "An SaaS email provider." "External System"
+        email = softwaresystem "E-mail System" "A SaaS email provider." "External System"
+        payments = softwaresystem "Payment Gateway" "A SaaS payments provider." "External System"
 
         enterprise "Astro Bookings Corporation"  {
             abStaff = person "AstroBookings Staff" "An employee of AstroBookings" "ABstaff"
@@ -19,13 +21,14 @@ workspace "Astro Bookings" "Domain model for Astro Bookings software system" {
 
         # relationships between people and software systems
         operator -> astroBookingsSystem "Register"
-        abStaff -> astroBookingsSystem "Approves operators and send invoices"
+        abStaff -> astroBookingsSystem "Promote offers, charge trips, manage whole system"
         traveler -> astroBookingsSystem "Confirm or annulate trip booking"
         astroBookingsSystem -> operatorAPI "Notifies bookings, cancelations, and invoices"
         astroBookingsSystem -> email "Sends e-mail using"
-        operatorAPI -> astroBookingsSystem "Offers and notifies cancelled trips"
+        astroBookingsSystem -> payments "Charge and refund bookings"
+        operatorAPI -> astroBookingsSystem "Offers and cancells trips"
         email -> traveler "Notifications about trip status"
-        email -> operator "Invoices of trips"
+        email -> operator "Invoices of trips fees"
     }
 
     views {
@@ -38,6 +41,7 @@ workspace "Astro Bookings" "Domain model for Astro Bookings software system" {
                 operator
                 operatorAPI
                 email
+                payments
             }
 
         }
@@ -48,6 +52,13 @@ workspace "Astro Bookings" "Domain model for Astro Bookings software system" {
                 fontSize 22
                 shape Person
             }
+            element "ABstaff" {
+                background #a371f7
+            }
+            element "Software System" {
+                background #a371f7
+                color #ffffff
+            }
             element "Traveler" {
                 background #3fb950
             }
@@ -57,15 +68,8 @@ workspace "Astro Bookings" "Domain model for Astro Bookings software system" {
             element "OperatorAPI" {
                 background #f85149
             }
-            element "ABstaff" {
-                background #a371f7
-            }
-            element "Software System" {
-                background #a371f7
-                color #ffffff
-            }
             element "External System" {
-                background #999999
+                background #d29922
                 color #ffffff
             }
         }
