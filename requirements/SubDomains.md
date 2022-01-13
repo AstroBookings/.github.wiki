@@ -1,5 +1,11 @@
 # 🎨 Astro Bookings Sub Domains
 
+Main areas of knowledge to better understand The Domain. Categorized in order of importance: Core -> Supporting -> Generic
+
+![Subdomains diagram image](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-sub-domains.png)
+
+> Detailed list of events and commands related to each one
+
 ## 💓 Core
 
 ### Offers
@@ -53,5 +59,3 @@
 - Send **Trip** management **Fee** to **Operator**
 
 ---
-
-![Subdomains diagram image](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-sub-domains.png)
