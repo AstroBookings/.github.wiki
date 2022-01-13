@@ -19,6 +19,8 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 - **Booking** payment refunded to **Traveler**
 - **Fee** charged to **Operator**
 
+---
+
 ## 📒 Concepts
 
 - **Agency** AstroBookings, the e-commerce intermediary
@@ -31,6 +33,8 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 - **Traveler** someone who books a trip
 - **Trip** a journey with flight and optionally staying nights
 - **VIP Traveler** a traveler that already booked more than 2 trips
+
+---
 
 ## 📋 Processes
 
@@ -47,6 +51,8 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 - Mark a **Traveler** as a **VIP Traveler**
 - Mark an **Operator** as **Loyal Operator**
 
+---
+
 ## 👩‍⚖️ Rules
 
 - The first 10 trips offered by an operator are charged 1% of what travelers finally paid
@@ -61,9 +67,3 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 - Operators are charged 50% of usual fees when canceling a trip
 - Loyal Operators are not charged on the trip cancellation
 - All payments and refunds will me managed by the agency
-
-#### ➡️ Events flow
-
-Domain events should be ordered in a timeline and connected with actors.
-
-> 🚧 To be done...
