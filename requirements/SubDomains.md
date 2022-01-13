@@ -1,4 +1,4 @@
-# 🎨 Astro Bookings SubDomains
+# 🎨 Astro Bookings Sub Domains
 
 ## 💓 Core
 

@@ -1,4 +1,4 @@
-# What our client wants
+# 📋 What our client wants
 
 > This documents represents **The Problem** we have to solve.
 
@@ -26,8 +26,10 @@ This is a simplified application of Strategic DDD, that gets the **problem space
 
 > Travelers use AstroBookings to book tickets for trips offered by operators
 
+Go deep to better understand what kind of problem we need to solve.
+
 ### [🖼️ The Domain Model](https://github.com/AstroBookings/.github/wiki/Domain)
 
-### [1️⃣ The Context diagram](https://github.com/AstroBookings/.github/wiki/Context-Diagram)
+### [1️⃣ The Context Diagram](https://github.com/AstroBookings/.github/wiki/Context-Diagram)
 
 ### [🎨 Subdomains](https://github.com/AstroBookings/.github/wiki/SubDomains)
