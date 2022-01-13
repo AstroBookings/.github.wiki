@@ -1,17 +1,9 @@
 # What we want to build
 
-## Strategic DDD
+This is a simplified implementation of Tactical DDD, that gets the **the domain model** from the problem space.
 
-### Ubiquitous language
-
-### Bounded context
-
-### Context Diagram
-
-## Tactical DDD
+### Container Diagrams
 
 ### Aggregates, Entities and Value Objects
 
 ### Modules, Services, Events and Repositories
-
-### Container Diagram

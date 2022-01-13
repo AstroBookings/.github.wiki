@@ -1,5 +1,7 @@
 # What our client wants
 
+> This documents represents **The Problem** we have to solve.
+
 ## 📩 Letters from Astro Bookings Corp.
 
 These are the first letters received from Astro Bookings department managers.
@@ -16,9 +18,16 @@ They are very general but have enough information to be a good starting point.
 
 - [**Financial** requirements from the CFO ](https://github.com/AstroBookings/.github/wiki/Requirements-AstroBookings-CFO-letter)
 
-## 🖼️ The domain model
+---
 
-> Getting the _problem space_ from requirements using **DDD Event Storm**
+## 🌄 The Problem Space
 
+This is a simplified application of Strategic DDD, that gets the **problem space** from requirements using _DDD Event Storm_.
 
-### [👉 The Domain](https://github.com/AstroBookings/.github/wiki/Domain)
+> Travelers use AstroBookings to book tickets for trips offered by operators
+
+### [🖼️ The Domain Model](https://github.com/AstroBookings/.github/wiki/Domain)
+
+### [1️⃣ The Context diagram](https://github.com/AstroBookings/.github/wiki/Context-Diagram)
+
+### [🎨 Subdomains](https://github.com/AstroBookings/.github/wiki/SubDomains)
