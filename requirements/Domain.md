@@ -4,13 +4,16 @@ Starting with the [letters with requirements](https://github.com/AstroBookings/.
 
 After that meeting, we could distill the **problem space** as lists of knowledge items.
 
+> See the **Event Storm diagram** below 👇
+
 ## 🌩️ Events (🟧 Domain Events)
 
 - **Operator** affiliated to **Agency**
 - **Trip** offered by the **Operator**
-- **Trip** notified by email to **VIP Traveler**
-- **Trip** promoted on web by **Agency**
+- **Trip** promoted by email to **VIP Traveler**
+- **Trip** published on web by **Agency**
 - **Traveler** registered at the **Agency**
+- **Booking** solicited by **Traveler**
 - **Booking** availability verified by **Operator**
 - **Booking** payment satisfied by **Traveler**
 - **Booking** confirmed to **Operator**
@@ -28,6 +31,7 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 - Ask for **Booking** availability to the **Operator** before confirm
 - Charge **Booking** price to the **Traveler** before confirm
 - Notify **Booking** confirmation to the **Operator**
+- Notify **Booking** confirmation to the **Traveler**
 - Notify **Booking** annulation to the **Operator**
 - Refund **Booking** price to the **Traveler** after annulation
 - Notify **Trip** cancellation to any **Traveler** by email
@@ -67,3 +71,7 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 - Operators are charged 50% of usual fees when canceling a trip
 - Loyal Operators are not charged on the trip cancellation
 - All payments and refunds will me managed by the agency
+
+---
+
+![Event Storm diagram](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-event-storm)

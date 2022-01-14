@@ -14,16 +14,23 @@ Main areas of knowledge to better understand The Domain. Categorized in order of
 - Publish **Trip** offer on the web
 - **Trip** notified by email to **VIP Traveler**
 - **Trip** promoted on web by **Agency**
+- **Trip** canceled by the **Operator**
+- Notify **Trip** cancellation to any **Traveler** by email
+- Refund **Booking** price to the **Traveler** after cancellation
 
 ### Bookings
 
+- **Booking** solicited by **Traveler**
 - Ask for **Booking** availability to the **Operator** before confirm
 - **Booking** availability verified by **Operator**
+- Charge **Booking** price to the **Traveler** before confirm
 - **Booking** payment satisfied by **Traveler**
-- **Booking** payment refunded to **Traveler**
-- **Booking** confirmed to **Operator**
+- Notify **Booking** confirmation to the **Operator**
+- Notify **Booking** confirmation to the **Traveler**
 - **Booking** annulled by **Traveler**
-- **Trip** canceled by the **Operator**
+- Notify **Booking** annulation to the **Operator**
+- Refund **Booking** price to the **Traveler** after annulation
+- **Booking** payment refunded to **Traveler**
 
 ---
 
@@ -38,6 +45,8 @@ Main areas of knowledge to better understand The Domain. Categorized in order of
 
 ### Invoicing
 
+- Calculate **Fee** for **Operator**
+- Send **Fee** to **Operator**
 - **Fee** charged to **Operator**
 
 ---
@@ -46,16 +55,12 @@ Main areas of knowledge to better understand The Domain. Categorized in order of
 
 ### Payments
 
-- Charge **Booking** price to the **Traveler** before confirm
-- Refund **Booking** price to the **Traveler** after annulation
-- Refund **Booking** price to the **Traveler** after cancellation
+- Charge to **Traveler**
+- Refund to **Traveler**
 
 ### Notifications
 
-- Notify **Trip** offer to every **VIP Traveler** by email
-- Notify **Booking** confirmation to the **Operator**
-- Notify **Booking** annulation to the **Operator**
-- Notify **Trip** cancellation to any **Traveler** by email
-- Send **Trip** management **Fee** to **Operator**
+- Notify **Operator** or **Traveler** by email
+- Notify **Operator** by calling API
 
 ---
