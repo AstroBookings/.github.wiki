@@ -4,7 +4,7 @@ Starting with the [letters with requirements](https://github.com/AstroBookings/.
 
 After that meeting, we could distill the **problem space** as lists of knowledge items.
 
-## 🌩️ Events
+## 🌩️ Events (🟧 Domain Events)
 
 - **Operator** affiliated to **Agency**
 - **Trip** offered by the **Operator**
@@ -21,7 +21,7 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 
 ---
 
-## 📋 Processes
+## 📋 Processes (🟨 Actors & 🟦 Commands)
 
 - Notify **Trip** offer to every **VIP Traveler** by email
 - Publish **Trip** offer on the web
@@ -38,7 +38,7 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 
 ---
 
-## 📒 Concepts
+## 📒 Concepts (Ubiquitous language)
 
 - **Agency** AstroBookings, the e-commerce intermediary
 - **Booking** a reservation to trip for one or more passengers
@@ -55,8 +55,8 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 
 ## 👩‍⚖️ Rules
 
-- The first 10 trips offered by an operator are charged 1% of what travelers finally paid
-- Next trips are charged 0.5% of what travelers finally paid to the operator
+- The first 10 trips offered by an operator are charged 1% of what travelers paid
+- Next trips are charged 0.5% of what travelers finally paid
 - Bookings made before public offer have a 10 % discount
 - Travelers can annulate bookings as whole
 - Travelers bookings annulations are charged based on time to launch
