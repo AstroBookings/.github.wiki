@@ -74,4 +74,4 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 
 ---
 
-![Event Storm diagram](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-event-storm)
+![Event Storm diagram](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-event-storm.png)
