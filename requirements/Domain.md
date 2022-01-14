@@ -4,7 +4,7 @@ Starting with the [letters with requirements](https://github.com/AstroBookings/.
 
 After that meeting, we could distill the **problem space** as lists of knowledge items.
 
-> See the **Event Storm diagram** below 👇
+> See the **Event Storm diagram** below 👇 or [here at full screen](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-event-storm.png)
 
 ## 🌩️ Events (🟧 Domain Events)
 
