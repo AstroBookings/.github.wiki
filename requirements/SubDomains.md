@@ -10,27 +10,36 @@ Main areas of knowledge to better understand The Domain. Categorized in order of
 
 ### Offers
 
+- Offer **Trip** by **Operator**
 - **Trip** offered by the **Operator**
+- Promote **Trip** to every **VIP Traveler** by email
+- **Trip** promoted by **Agency** email to **VIP Traveler**
 - Publish **Trip** offer on the web
-- **Trip** notified by email to **VIP Traveler**
-- **Trip** promoted on web by **Agency**
+- **Trip** published on web by **Agency**
+- Cancel **Trip** by **Operator**
 - **Trip** canceled by the **Operator**
-- Notify **Trip** cancellation to any **Traveler** by email
 - Refund **Booking** price to the **Traveler** after cancellation
+- **Booking** refunded to **Traveler**
+- Notify **Trip** cancellation to any **Traveler** by email
+- **Cancellation** notified to **Traveler**
 
 ### Bookings
 
+- Solicite **Booking** by the **Traveler**
 - **Booking** solicited by **Traveler**
 - Ask for **Booking** availability to the **Operator** before confirm
-- **Booking** availability verified by **Operator**
+- **Availability** verified by **Operator**
 - Charge **Booking** price to the **Traveler** before confirm
-- **Booking** payment satisfied by **Traveler**
-- Notify **Booking** confirmation to the **Operator**
+- **Booking** paid by **Traveler**
+- Reserve **Booking** with the **Operator**
+- **Booking** reserved by **Operator**
 - Notify **Booking** confirmation to the **Traveler**
+- **Booking** confirmed to **Traveler**
 - **Booking** annulled by **Traveler**
-- Notify **Booking** annulation to the **Operator**
 - Refund **Booking** price to the **Traveler** after annulation
-- **Booking** payment refunded to **Traveler**
+- **Booking** refunded to **Traveler**
+- Release **Booking** with **Operator**
+- **Booking** released by **Traveler**
 
 ---
 
