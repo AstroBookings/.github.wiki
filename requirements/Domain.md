@@ -8,32 +8,38 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 
 ## 🌩️ Events (🟧 Domain Events)
 
-- **Operator** affiliated to **Agency**
+- **Operator** affiliated by **Agency**
 - **Trip** offered by the **Operator**
-- **Trip** promoted by email to **VIP Traveler**
+- **Trip** promoted by **Agency** email to **VIP Traveler**
 - **Trip** published on web by **Agency**
-- **Traveler** registered at the **Agency**
+- **Traveler** registered
 - **Booking** solicited by **Traveler**
-- **Booking** availability verified by **Operator**
-- **Booking** payment satisfied by **Traveler**
-- **Booking** confirmed to **Operator**
+- **Availability** verified by **Operator**
+- **Booking** paid by **Traveler**
+- **Booking** reserved by **Operator**
+- **Booking** confirmed to **Traveler**
 - **Booking** annulled by **Traveler**
+- **Booking** refunded to **Traveler**
+- **Booking** released by **Operator**
 - **Trip** canceled by the **Operator**
-- **Booking** payment refunded to **Traveler**
+- **Cancellation** notified to **Traveler**
 - **Fee** charged to **Operator**
 
 ---
 
 ## 📋 Processes (🟨 Actors & 🟦 Commands)
 
-- Notify **Trip** offer to every **VIP Traveler** by email
+- Offer **Trip** by **Operator**
+- Promote **Trip** to every **VIP Traveler** by email
 - Publish **Trip** offer on the web
+- Solicite **Booking** by the **Traveler**
 - Ask for **Booking** availability to the **Operator** before confirm
 - Charge **Booking** price to the **Traveler** before confirm
-- Notify **Booking** confirmation to the **Operator**
+- Reserve **Booking** with the **Operator**
 - Notify **Booking** confirmation to the **Traveler**
-- Notify **Booking** annulation to the **Operator**
+- Annulate **Booking** with **Operator**
 - Refund **Booking** price to the **Traveler** after annulation
+- Cancel **Trip** by **Operator**
 - Notify **Trip** cancellation to any **Traveler** by email
 - Refund **Booking** price to the **Traveler** after cancellation
 - Send **Trip** management **Fee** to **Operator**
@@ -44,8 +50,11 @@ After that meeting, we could distill the **problem space** as lists of knowledge
 
 ## 📒 Concepts (Ubiquitous language)
 
+- **Annulation** the traveler do not want to take the trip
+- **Availability** remanent seats or beds on a trip
 - **Agency** AstroBookings, the e-commerce intermediary
 - **Booking** a reservation to trip for one or more passengers
+- **Cancellation** the trip will not take place
 - **Fee** our charged commission
 - **Loyal Operator** an operator that offered more than 10 trips
 - **Operator** a company that offers trips
