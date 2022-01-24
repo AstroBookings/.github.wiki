@@ -6,6 +6,6 @@
 
 ---
 
-### [⌨️ The context diagram textual definition with DSL](https://github.com/AstroBookings/.github/wiki/requirements/context.diagram.dsl)
+### [⌨️ The context diagram textual definition with DSL](https://github.com/AstroBookings/.github/wiki/design/context.diagram.dsl)
 
 ### [🖥️ Full view of the system context diagram](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-Context-Diagram.png)
