@@ -6,9 +6,9 @@
 
 ### [2️⃣ The Containers Diagram](https://github.com/AstroBookings/.github/wiki/Containers-Diagram)
 
-> 🚧 To be done...
-
 ## Tactical DDD
+
+> 🚧 To be done...
 
 ### Aggregates, Entities and Value Objects
 
