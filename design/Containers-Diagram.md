@@ -1,4 +1,4 @@
-# 1️⃣ Astro Bookings Containers Diagram
+# Level 2️⃣ Astro Bookings Containers Diagram
 
 ![Containers diagram image](https://github.com/AstroBookings/.github/wiki/design/AstroBookings-Containers-Diagram.png)
 
@@ -6,6 +6,6 @@
 
 ---
 
-### [⌨️ The containers diagram textual definition with DSL](https://github.com/AstroBookings/.github/wiki/requirements/containers.diagram.dsl)
+### [⌨️ The Containers diagram textual definition with DSL](https://github.com/AstroBookings/.github/wiki/requirements/containers.diagram.dsl)
 
-### [🖥️ Full view of the container diagram](https://github.com/AstroBookings/.github/wiki/design/AstroBookings-Containers-Diagram.png)
+### [🖥️ Full view of the Containers diagram](https://github.com/AstroBookings/.github/wiki/design/AstroBookings-Containers-Diagram.png)
