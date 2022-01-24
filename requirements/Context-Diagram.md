@@ -1,4 +1,4 @@
-# 1️⃣ Astro Bookings Context Diagram
+# Level 1️⃣ Astro Bookings Context Diagram
 
 ![Context diagram image](https://github.com/AstroBookings/.github/wiki/requirements/AstroBookings-Context-Diagram.png)
 

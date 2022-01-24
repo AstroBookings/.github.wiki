@@ -30,6 +30,6 @@ Go deep to better understand what kind of problem we need to solve.
 
 ### [🖼️ The Domain Model](https://github.com/AstroBookings/.github/wiki/Domain)
 
-### [1️⃣ The Context Diagram](https://github.com/AstroBookings/.github/wiki/Context-Diagram)
+### [Level 1️⃣ The Context Diagram](https://github.com/AstroBookings/.github/wiki/Context-Diagram)
 
 ### [🎨 Subdomains](https://github.com/AstroBookings/.github/wiki/SubDomains)

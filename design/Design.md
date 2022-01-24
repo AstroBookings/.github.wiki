@@ -4,7 +4,7 @@
 
 ## System Architecture
 
-### [2️⃣ The Containers Diagram](https://github.com/AstroBookings/.github/wiki/Containers-Diagram)
+### [Level 2️⃣ The Containers Diagram](https://github.com/AstroBookings/.github/wiki/Containers-Diagram)
 
 ## Tactical DDD
 
