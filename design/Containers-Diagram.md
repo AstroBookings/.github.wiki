@@ -6,6 +6,6 @@
 
 ---
 
-### [⌨️ The Containers diagram textual definition with DSL](https://github.com/AstroBookings/.github/wiki/requirements/containers.diagram.dsl)
+### [⌨️ The Containers diagram textual definition with DSL](https://raw.githubusercontent.com/wiki/AstroBookings/.github/design/containers.diagram.dsl)
 
 ### [🖥️ Full view of the Containers diagram](https://github.com/AstroBookings/.github/wiki/design/AstroBookings-Containers-Diagram.png)
