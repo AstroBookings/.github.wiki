@@ -1,5 +1,11 @@
 {
   "cSpell.words": [
-    "Godin"
+    "Godin",
+    "softwaresystem",
+    "systemcontext",
+    "systemlandscape"
+  ],
+  "cSpell.enableFiletypes": [
+    "c4"
   ]
 }

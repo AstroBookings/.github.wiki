@@ -1,5 +1,8 @@
 /*
- * Astro Bookings models
+ * Astro Bookings
+
+
+  models
  * - Context
  * https://structurizr.com/workspace/71367/dsl
 */
@@ -16,22 +19,31 @@ workspace "Astro Bookings" "Domain model for Astro Bookings software system" {
 
         enterprise "Astro Bookings Corporation"  {
             abStaff = person "AstroBookings Staff" "An employee of AstroBookings" "ABstaff"
-            astroBookingsSystem = softwaresystem "Astro Bookings System" "Allows providers offers trips, and travelers book them."
+            astroBookingsSystem = softwaresystem "Astro Bookings System" "Allows providers offers trips, and travelers book them." {
+                singlePageApplication = container "Single-Page Application" "Provides all of the Internet banking functionality to customers via their web browser." "JavaScript and Angular" "Web Browser"
+                apiApplication = container "API Application" "Provides Internet banking functionality via a JSON/HTTPS API." "Java and Spring MVC"
+                database = container "Database" "Stores user registration information, hashed authentication credentials, access logs, etc." "Oracle Database Schema" "Database"
+            }
         }
 
         # relationships between people and software systems
         operator -> astroBookingsSystem "Register"
         abStaff -> astroBookingsSystem "Promote offers, charge trips, manage whole system"
         traveler -> astroBookingsSystem "Confirm or annulate trip booking"
-        astroBookingsSystem -> operatorAPI "Notifies bookings, cancelations, and invoices"
+        astroBookingsSystem -> operatorAPI "Notifies bookings, cancellations, and invoices"
         astroBookingsSystem -> email "Sends e-mail using"
         astroBookingsSystem -> payments "Charge and refund bookings"
-        operatorAPI -> astroBookingsSystem "Offers and cancells trips"
+        operatorAPI -> astroBookingsSystem "Offers and cancels trips"
         email -> traveler "Notifications about trip status"
         email -> operator "Invoices of trips fees"
     }
 
     views {
+
+     systemlandscape "SystemLandscape" {
+            include *
+            autoLayout
+        }
 
         systemcontext astroBookingsSystem "SystemContext" {
             include *
@@ -45,6 +57,17 @@ workspace "Astro Bookings" "Domain model for Astro Bookings software system" {
             }
 
         }
+
+        container astroBookingsSystem "Containers" {
+            include *
+            animation {
+                singlePageApplication
+                apiApplication
+                database
+            }
+            autoLayout
+        }
+
 
         styles {
             element "Person" {
@@ -71,6 +94,9 @@ workspace "Astro Bookings" "Domain model for Astro Bookings software system" {
             element "External System" {
                 background #d29922
                 color #ffffff
+            }
+            element "Database" {
+                background #3fb950
             }
         }
     }
