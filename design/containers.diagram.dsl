@@ -10,7 +10,6 @@ workspace "Astro Bookings" "Architecture diagrams for Astro Bookings software sy
         operator = person "Operator" "A company that offers trips." "Operator"
 
         operatorAPI = softwaresystem "Operator API" "An API to comunicate with an Operator" "OperatorAPI"
-
         email = softwaresystem "E-mail System" "A SaaS email provider." "External System"
         payments = softwaresystem "Payment Gateway" "A SaaS payments provider." "External System"
 
@@ -19,8 +18,10 @@ workspace "Astro Bookings" "Architecture diagrams for Astro Bookings software sy
             astroBookingsSystem = softwaresystem "Astro Bookings System" "Allows providers offers trips, and travelers book them." {
                 webSpa = container "Web SPA" "Provides all of the functionality to travelers and staff via their web browser." "Angular" "SPA"
                 restApi = container "REST API" "Provides data transfer capabilities through JSON/HTTPS API." "Nest Express" "API"
-                commandsService = container "Commands service" "Service to process commands received as subscription events." "Nest Express" "Service"
+
                 messageQueue = container "Message queue" "Asynchronous message queue for events communication." "Rabbit MQ" "External System"
+                commandsService = container "Commands service" "Service to process commands received as subscription events." "Nest Express" "Service"
+
                 transactionalDatabase = container "Transactional DataBase" "Stores users, trip offers, bookings and payments records." "SQL" "Database"
                 informationalDatabase = container "Informational DataBase" "Stores read only data for published offers, trip and booking status." "MongoDB" "Database"
             }
@@ -30,15 +31,20 @@ workspace "Astro Bookings" "Architecture diagrams for Astro Bookings software sy
         operator -> astroBookingsSystem "Register, offer and cancel trips"
         abStaff -> astroBookingsSystem "Promote offers, charge trips, manage whole system"
         traveler -> astroBookingsSystem "Confirm or annulate trip booking"
+
         astroBookingsSystem -> operatorAPI "Notifies bookings and traveler annulations"
         astroBookingsSystem -> email "Sends e-mail using"
         astroBookingsSystem -> payments "Charge and refund bookings"
+
         email -> traveler "Notifications about trip status"
         email -> operator "Invoices of trips fees"
-        webSpa -> restApi "Get posts, offers, bookings and payments"
+
+        webSpa -> restApi "Trips, bookings and payments"
         restApi -> messageQueue "Publishes commands"
         restApi -> informationalDatabase "Retrieves data for queries"
+
         messageQueue -> commandsService "Subscribe to events"
+
         commandsService -> messageQueue "Publishes more commands"
         commandsService -> transactionalDatabase "Data Transactions"
         commandsService -> informationalDatabase "Consolidated information"
@@ -77,7 +83,6 @@ workspace "Astro Bookings" "Architecture diagrams for Astro Bookings software sy
                 transactionalDatabase
                 informationalDatabase
             }
-            autoLayout
         }
 
 
