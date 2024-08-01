@@ -50,6 +50,8 @@ Anonymous access should be allowed to visitors and bots of the customer web app.
 
 Any supplier, customer or employee must be authenticated to access the system.
 
+Any supplier, customer or employee must have a role to access the system.
+
 ### Reliability
 
 The system should generate proper logs to trace its behavior. It should perform a fast startup and shutdown process to increase our uptime percentage.

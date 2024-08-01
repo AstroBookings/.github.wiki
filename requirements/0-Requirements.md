@@ -32,9 +32,9 @@ Suppliers offer, delay or cancel launches on their rockets.
 
 Customers book and cancel tickets for launches offered by suppliers.
 
-### Employees needs
+### Financial needs
 
-Employees checks bookings, issue invoices and manage payments for suppliers and customers.
+Financial employees checks bookings, issue invoices and manage payments for suppliers and customers.
 
 ### IT department needs
 
