@@ -1,4 +1,4 @@
-# 📋 What our client wants
+# 📋 What Astro Bookings wants
 
 > This documents represents **The Problem** we have to solve.
 
@@ -14,9 +14,9 @@ They are very general but have enough information to be a good starting point.
 
 - [**Marketing** requirements from the CMO ](https://github.com/AstroBookings/.github/wiki/Requirements-AstroBookings-CMO-letter)
 
-- [**Technical** requirements from the CTO ](https://github.com/AstroBookings/.github/wiki/Requirements-AstroBookings-CTO-letter)
-
 - [**Financial** requirements from the CFO ](https://github.com/AstroBookings/.github/wiki/Requirements-AstroBookings-CFO-letter)
+
+- [**Technical** requirements from the CTO ](https://github.com/AstroBookings/.github/wiki/Requirements-AstroBookings-CTO-letter)
 
 ---
 
@@ -24,7 +24,7 @@ They are very general but have enough information to be a good starting point.
 
 This is a simplified application of Strategic DDD, that gets the **problem space** from requirements using _DDD Event Storm_.
 
-> Travelers use AstroBookings to book tickets for trips offered by operators
+> Customers use AstroBookings to book tickets for launches offered by suppliers
 
 Go deep to better understand what kind of problem we need to solve.
 

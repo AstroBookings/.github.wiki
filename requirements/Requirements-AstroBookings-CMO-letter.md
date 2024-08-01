@@ -2,16 +2,15 @@ Hi there, this is Guy Godin the leader of Astro Bookings on the kingdom of digit
 
 We are thrilled to tell you about our marketing strategy. And the role we want your solution to play.
 
-We need a **landing page** where we can showcase the next flights and the list of our hotels with the number of rooms available.
+We need a **landing page** where we can showcase the next rocket launches with seats available so customers can book reservations in a _first-come, first-served_ way.
 
-In addition, when there is a new scheduled launch, we want to **inform our VIP clients first by email**, giving them a link to the click-and-book landing page. Where they could reserve their trips in a _first-come, first-served real-time_ way before they are offered to the rest of the public. Any client can book up to four seats, but VIPs can take two more.
+Any customer can book up to four seats, but VIPs can take two more. What is a VIP? Well, they are customers who have already booked two trips with us.
 
-Also, there are rules for **cancellation**. Any client can do it any time, but providers will refund only 80% if they do it two months before launching, 50% if more than one month before, and nothing on the last month. And our fees will be calculated according to this nasty reality.
+When any supplier scheduled a new launch, we want to **inform our VIP customers by email**, giving them a link to launch booking page where they could reserve their trips.
 
-Of course, in case of cancellation by **operator’s fault**, they will refund 100% to travelers but we will charge 50% of the usual fee to them for the costs of our intermediation.
+Customers can **cancel** their bookings and will be refunded a portion of their money if they do so well in advance.
 
-One more thing, we want our site to be _SEO-friendly_ and super easy to use.
-Translated in English and Spanish and fast as a rocket.
+One more thing, we want our site to be _SEO-friendly_, super easy to use, and fast as a rocket.
 
 Text me in the remote case that you have any doubt.
 

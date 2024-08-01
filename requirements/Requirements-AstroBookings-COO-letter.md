@@ -1,22 +1,26 @@
-Hello, my name is Rachel Ripley and I am in charge of business operatives for Astro Bookings.
+Hi, my name is Rachel Ripley and I'm in charge of Astro Bookings' business operations.
 
-As you may know, we need your help to have a software system that brings support to our activities.
+As you know, we need your help to have a software system to support our activities.
 
-We work with several companies that conduct **space travel on their passenger rockets**.
+We work with several companies that make **space trips on their passenger rockets**. We call them _suppliers_.
 
-Few small capacities per spacecraft make available seats scarce. So, _when space operators schedule a new launch, we must notify_ our VIP customers immediately and ensure that the seats are sold in the order they are booked.
+Travelers can book seats on these rockets for offered launches through our platform. We call them _customers_.
 
-Some of these flights are _roundtrips_ that land in the same spaceport where they were launched. Others are _flights with a destination_ on an orbital or moon-based hotel. In such a case our travelers must _book rooms_ until the next rocket takes them back to the earth.
+**Suppliers** needs a web site to showcase their rockets and scheduled launches. Each rocket has a limited capacity of passengers and destination range. It can be Low Earth Orbit, the ISS, Moon or even Mars. Then, they can create launch offers with a price per seat. The launch will take place from a spaceport in a specific date beyond one year.
 
-Our affiliated **suppliers** want to be notified in real-time of every booking or cancellation made by **travelers**. And also wants a service where they can notify us of any news about launches or hotel issues.
+Launches may be delayed due to weather conditions, technical issues, or other reasons. Launches can be cancelled 3 months before if 80% of the seats are not filled.
 
-Our **staff** in charge needs to be able to add, change or remove any information about suppliers, their rockets, and hotels.
+They want to be informed by email of the status of bookings and cancellations. They also want to see this information on the web, with the list of passengers and the amount of money collected for each launch.
 
-How do we make money? We charge a small 1% fee of each transaction to our suppliers for their first 10 offers. After that, we only charge 0.5%.
+Our **employees** must be able to see the status of bookings and launches to issue invoices and refunds to customers and suppliers.
 
-Prices for clients are established and charged directly by the operators.
+They are also responsible for controlling payments status.
 
-My colleagues from the marketing and technology departments will give you more requirements to be fulfilled by your solution.
+**Customers** can see the available launches and book seats. They can cancel their bookings and receive refunds according to the conditions of the launch offer.
+
+The also must be informed of the launch incidents and receive invoices and refunds according to the conditions of contracting services.
+
+My colleagues from the marketing, financial and technology departments will give you more requirements to be fulfilled by your solution.
 
 Don’t hesitate to ask anything you want, best regards
 

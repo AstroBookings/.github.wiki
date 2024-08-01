@@ -2,13 +2,15 @@ Good morning, my name is Warren and I am the Chief Financial Officer of Astro Bo
 
 I am only writing to tell you how our company makes money.
 
-After a trip is ended we charge a fee to our affiliated providers for every transaction processed on our system.
+We are in charge of invoicing and collecting bookings from customers of any launch.
 
-Usually, this will be 1 % of the total cost they charged to the client.
+When the launch takes place, we send a document to the supplier with the amount collected so that they can issue us the corresponding invoice.
 
-After 10 flying offers successfully sold, we reduce the fee to 0.5 %
+We then charge a commission to suppliers for each booking made for a launch through our platform. Usually, the fee will be 1 % of the total cost charged to the customers. After 2 flying offers successfully sold, we reduce the fee to 0.8 %
 
-If an offer is canceled by our provider's fault, we will charge the same fee.
+If a customer cancels the booking, we and the supplier will refund a portion of the money in certain situations. The amount will be 90% of the total cost if the cancellation is made 1 year before the launch, and 70% if it is made 3 months before. After that, the customer will not be refunded and seats will be considered sold due to the preparation time of the launch.
+
+A launch offer will be canceled if 20% of the seats are not filled 3 months before the launch date. In this case, we will refund the money to customers and charge the supplier with 1000USD for each booking sold for the operative costs.
 
 Hope you and your family are safe and well.
 
