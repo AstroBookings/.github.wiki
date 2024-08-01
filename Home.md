@@ -8,7 +8,7 @@ Welcome to **the project _wiki_** with documentation related to the entire devel
 
 - What our client wants
 
-## [📐 Design](https://github.com/AstroBookings/.github/wiki/Design)
+## [📐 Design](https://github.com/AstroBookings/.github/wiki/1-Design)
 
 - What we want to build
 
