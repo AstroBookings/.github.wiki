@@ -22,14 +22,22 @@ They are very general but have enough information to be a good starting point.
 
 ## 🌄 The Problem Space
 
-This is a simplified application of Strategic DDD, that gets the **problem space** from requirements using _DDD Event Storm_.
+This is a simplified view of the **problem space** from requirements.
 
-> Customers use AstroBookings to book tickets for launches offered by suppliers
+### Suppliers needs
 
-Go deep to better understand what kind of problem we need to solve.
+Suppliers offer, delay or cancel launches on their rockets.
 
-### [🖼️ The Domain Model](https://github.com/AstroBookings/.github/wiki/Domain)
+### Customers needs
 
-### [Level 1️⃣ The Context Diagram](https://github.com/AstroBookings/.github/wiki/Context-Diagram)
+Customers book and cancel tickets for launches offered by suppliers.
 
-### [🎨 Subdomains](https://github.com/AstroBookings/.github/wiki/SubDomains)
+### Employees needs
+
+Employees checks bookings, issue invoices and manage payments for suppliers and customers.
+
+### IT department needs
+
+IT department manages security, notifications, and checks the status of the system
+
+> Go deep to better understand what kind of problem we need to solve.
