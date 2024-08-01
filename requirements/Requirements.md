@@ -8,15 +8,15 @@ These are the first letters received from Astro Bookings department managers.
 
 They are very general but have enough information to be a good starting point.
 
-- [**General** requirements from the CEO ](https://github.com/AstroBookings/.github/wiki/Requirements-AstroBookings-CEO-letter)
+- [**General** requirements from the CEO ](https://github.com/AstroBookings/.github/wiki/1-AstroBookings-General_requirements-CEO-letter)
 
-- [**Operational** requirements from the COO ](https://github.com/AstroBookings/.github/wiki/Requirements-AstroBookings-COO-letter)
+- [**Operational** requirements from the COO ](https://github.com/AstroBookings/.github/wiki/2-AstroBookings-Operational_requirements-COO-letter)
 
-- [**Marketing** requirements from the CMO ](https://github.com/AstroBookings/.github/wiki/Requirements-AstroBookings-CMO-letter)
+- [**Marketing** requirements from the CMO ](https://github.com/AstroBookings/.github/wiki/3-AstroBookings-Marqueting_requirements-CMO-letter)
 
-- [**Financial** requirements from the CFO ](https://github.com/AstroBookings/.github/wiki/Requirements-AstroBookings-CFO-letter)
+- [**Financial** requirements from the CFO ](https://github.com/AstroBookings/.github/wiki/4-AstroBookings-Financial_requirements-CFO-letter)
 
-- [**Technical** requirements from the CTO ](https://github.com/AstroBookings/.github/wiki/Requirements-AstroBookings-CTO-letter)
+- [**Technical** requirements from the CTO ](https://github.com/AstroBookings/.github/wiki/5-AstroBookings-Technical_requirements-CFO-letter)
 
 ---
 
