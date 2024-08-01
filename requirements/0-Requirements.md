@@ -4,7 +4,7 @@
 
 ## 📩 Letters from Astro Bookings Corp.
 
-These are the first letters received from Astro Bookings department managers.
+These are the first letters received from _Astro Bookings_ department managers.
 
 They are very general but have enough information to be a good starting point.
 

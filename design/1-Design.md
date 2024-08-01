@@ -6,7 +6,7 @@
 
 The system will be composed of several independent modules: web applications, API services, databases, and job schedulers.
 
-### Web Applications
+### 🌐 Web Applications
 
 The system will have three web applications:
 
@@ -18,7 +18,7 @@ The system will have three web applications:
 
 - **Customers Portal**: A web application where customers can see the available launches and book seats. They can cancel their bookings and see any incidence of the launch. They will see invoices and refunds according to the conditions of contracting services.
 
-### API Services
+### 👔 API Services
 
 The system will have three API services:
 
@@ -28,7 +28,7 @@ The system will have three API services:
 
 - **Customers API**: An API for accessing a MongoDB database where read the information and write the changes for the customers web application.
 
-### Databases
+### 🗂️ Databases
 
 The system will have three databases:
 
@@ -38,33 +38,33 @@ The system will have three databases:
 
 - **System Database**: A MongoDB documental database used by the System API to store core system info like notifications, user credentials, synchronization messages, and log entries.
 
-### Job Schedulers
+### 🧑‍🏭 Job Schedulers
 
 - **System worker**: A job scheduler that uses former data to send emails to suppliers and customers, and to conciliate relational and NoSQL databases of any change.
 
 ## System diagram
 
 ```ascii
-[Suppliers Portal]
-  -> [Operations API]
-    -> [Operations Database]
-  -> [System API]
-    -> [System Database]
-[Financial Portal]
-  -> [Operations API]
-    -> [Operations Database]
-  -> [System API]
-    -> [System Database]
-[IT Portal]
-  -> [System API]
-    -> [System Database]
-[Customers Portal]
-  -> [Customers API]
-    -> [Customer Database]
-  -> [System API]
-    -> [System Database]
-[System worker]
-  -> [Operations Database]
-  -> [Customer Database]
-  -> [System Database]
+[🌐 Suppliers Portal]
+  -> [👔 Operations API]
+    -> [🗂️ Operations Database]
+  -> [👔 System API]
+    -> [🗂️ System Database]
+[🌐 Financial Portal]
+  -> [👔 Operations API]
+    -> [🗂️ Operations Database]
+  -> [👔 System API]
+    -> [🗂️ System Database]
+[🌐 IT Portal]
+  -> [👔 System API]
+    -> [🗂️ System Database]
+[🌐 Customers Portal]
+  -> [👔 Customers API]
+    -> [🗂️ Customer Database]
+  -> [👔 System API]
+    -> [🗂️ System Database]
+[🧑‍🏭 System worker]
+  -> [🗂️ Operations Database]
+  -> [🗂️ Customer Database]
+  -> [🗂️ System Database]
 ```

@@ -10,7 +10,7 @@ Welcome to **the project _wiki_** with documentation related to the entire devel
 
 ## [📐 Design](https://github.com/AstroBookings/.github/wiki/1-Design)
 
-- What we want to build
+- What we are going to build
 
 ## [🧑‍💻 Code](https://github.com/AstroBookings/.github/wiki/Code)
 
