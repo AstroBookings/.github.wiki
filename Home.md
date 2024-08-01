@@ -4,7 +4,7 @@
 
 Welcome to **the project _wiki_** with documentation related to the entire development lifecycle.
 
-## [📋 Requirements](https://github.com/AstroBookings/.github/wiki/Requirements)
+## [📋 Requirements](https://github.com/AstroBookings/.github/wiki/0-Requirements)
 
 - What our client wants
 
