@@ -48,13 +48,25 @@ Write a job scheduler that uses former data to send emails to suppliers and cust
 
 Anonymous access should be allowed to visitors and bots of the customer web app. They should be able to see the launches with available seats.
 
-Any supplier, customer or employee must be authenticated to access the system.
+Any supplier, customer or department employee must be authenticated to access the system.
 
-Any supplier, customer or employee must have a role to access the system.
+Any user must be identified by an email and a password and have an specific role.
 
 ### Reliability
 
 The system should generate proper logs to trace its behavior. It should perform a fast startup and shutdown process to increase our uptime percentage.
+
+Notifications will be sent with an external service, we must have a log of the status of the notification.
+
+Operational data should be stored in a relational database.
+
+Informational and operational customer data should be stored in a non-relational database.
+
+We need a job scheduler that sends emails to suppliers and customers, and conciliates relational and NoSQL databases of any change.
+
+System logs and user credentials should be also stored in a non-relational database.
+
+The It department should have a web application to check the status of the system and the logs.
 
 That is all for now. In case of doubt try to adhere to the _twelve-factor app methodology_, and ask me any other questions that are left behind.
 
