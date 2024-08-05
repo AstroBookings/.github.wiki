@@ -14,25 +14,31 @@ Travelers can book seats on these rockets for offered launches through our platf
 
 **Suppliers** needs a web site to showcase their rockets and scheduled launches.
 Each rocket has a limited capacity of passengers and destination range. It can be Low Earth Orbit, the ISS, Moon or even Mars.
+
 Then, they can create launch offers with a price per seat.
+
 The launch will take place from a spaceport in a specific date beyond one year. Launches may be delayed or aborted due to weather conditions, technical issues, or other reasons. Launches can be aborted 3 months before if 80% of the seats are not filled.
+
 They want to be informed by email of the status of bookings and cancellations. They also want to see this information on the web, with the list of passengers and the amount of money collected for each launch.
 
-**Customers** can see the available launches and book seats. They can cancel their bookings and receive refunds according to the conditions of the launch offer. They can also see the status of their bookings and the amount of money they have paid for each launch. They also must be informed of the launch incidents and receive invoices and refunds according to the conditions of contracting services.
+Customers can see the available launches and book seats. They can cancel their bookings and receive refunds according to the conditions of the launch offer. They can also see the status of their bookings and the amount of money they have paid for each launch.
+They also must be informed of the launch incidents and receive invoices and refunds according to the conditions of contracting services.
 
-We need a **landing page** where we can showcase the next rocket launches with seats available so customers can book reservations in a _first-come, first-served_ way.
+We need a landing page where we can showcase the next rocket launches with seats available so customers can book reservations in a _first-come, first-served_ way.
 
-Any customer can book up to four seats, but VIPs can take two more. What is a VIP? Well, they are customers who have already booked two trips with us. For every passenger booked, we need to know their name, email, phone number, and more importantly, their age must be between 18 and 65.
+Any customer can book up to four seats, but VIPs can take two more. What is a VIP? Well, they are customers who have already booked two trips with us.
 
-Our financial **employees** must be able to see the status of bookings and launches to issue invoices and refunds to customers and suppliers.They are also responsible for controlling payments status for each invoice and the amount of money collected for each launch.
+For every passenger booked, we need to know their name, email, phone number, and more importantly, their age must be between 18 and 65. Suppliers should be able to see this information for each booking.
 
-The **IT employees** must be able to manage the notifications system, to check if there are pending emails to send to customers and suppliers.
+Our financial employees must be able to see the status of bookings and launches to issue invoices and refunds to customers and suppliers.They are also responsible for controlling payments status for each invoice and the amount of money collected for each launch.
+
+The IT employees must be able to manage the notifications system, to check if there are pending emails to send to customers and suppliers.
 
 When any supplier scheduled a new launch, we want to inform our VIP customers by email, giving them a link to launch booking page where they could reserve their trips.
 
 Every launch should have a web friendly URL that can be shared on social media inluding the rocket name, the spaceport, destination and the date of the launch.
 
-Customers can **cancel** their bookings and will be refunded a portion of their money if they do so well in advance.
+Customers can cancel their bookings and will be refunded a portion of their money if they do so well in advance.
 
 Of course we also want to notify our clients of any issue on the launch status.
 
