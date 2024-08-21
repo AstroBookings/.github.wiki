@@ -1,4 +1,4 @@
-**[Astro Bookings](https://github.com/AstroBookings) Community Development**
+**[Astro Bookings](https://github.com/AstroBookings) Clean Development**
 
 An open-source solution meant to teach real development skills.
 

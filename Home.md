@@ -1,6 +1,6 @@
 # 📚 Development process documentation
 
-> [🚀 Astro Bookings](https://github.com/AstroBookings) Community Development
+> [🚀 Astro Bookings](https://github.com/AstroBookings) Clean Development
 
 Welcome to **the project _wiki_** with documentation related to the entire development lifecycle.
 
