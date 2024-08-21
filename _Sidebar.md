@@ -1,5 +1,5 @@
 - [🚀 Home](https://github.com/AstroBookings/.github/wiki/)
-- [📋 Requirements](https://github.com/AstroBookings/.github/wiki/Requirements)
+- [📋 Requirements](https://github.com/AstroBookings/.github/wiki/0-Requirements)
 - [📐 Design](https://github.com/AstroBookings/.github/wiki/Design)
 - [🧑‍💻 Code](https://github.com/AstroBookings/.github/wiki/Code)
 - [📦 Deployment](https://github.com/AstroBookings/.github/wiki/Deployment)
